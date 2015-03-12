@@ -1,3 +1,3 @@
 * [Introduction](Home)
-* [Compilation](HowToCompile)
+* [Compilation](Compilation-How-To-for-the-RIFT-Authenticator-for-Windows)
 * [RIFT Mobile Authenticator for Android explained](RiftAuthenticatorExplained)

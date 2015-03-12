@@ -1,3 +1,3 @@
-* [Home Introduction]
-* [HowToCompile Compilation]
-* [RiftAuthenticatorExplained RIFT Mobile Authenticator for Android explained]
+* [Introduction](Home)
+* [Compilation](HowToCompile)
+* [RIFT Mobile Authenticator for Android explained](RiftAuthenticatorExplained)

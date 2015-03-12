@@ -4,12 +4,10 @@ This page shows you how to download and compile the source code.
 
 # Requirements
 
-1. [Mercurial](http://mercurial.selenic.com/downloads/)
-  * It's recommended to use TortoiseHG which is much easier to use
-2. Visual Studio 2010 Professional SP1
+1. Visual Studio 2010 Professional SP1
   * Using Visual C# 2010 Express might work too, but you won't be able to create an installer
   * You can download the express edition from [here](http://www.microsoft.com/visualstudio/en-us/products/2010-editions/visual-csharp-express)
-3. [Windows Installer XML toolset](http://wix.sourceforge.net/)
+1. [Windows Installer XML toolset](http://wix.sourceforge.net/)
   * I used a weekly build: [3.6.2012.0](http://wix.sourceforge.net/releases/3.6.2012.0/)
 
 # Download the source code

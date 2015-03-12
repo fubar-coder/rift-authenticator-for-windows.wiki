@@ -10,16 +10,6 @@ This page shows you how to download and compile the source code.
 1. [Windows Installer XML toolset](http://wix.sourceforge.net/)
   * I used a weekly build: [3.6.2012.0](http://wix.sourceforge.net/releases/3.6.2012.0/)
 
-# Download the source code
-
-## Cloning the source using Mercurial
-
-You can use both the [command line application or TortoiseHG](http://mercurial.selenic.com/downloads/). The URL for cloning the repository can be found on the [project web site](http://code.google.com/p/rift-authenticator-for-windows/source/checkout).
-
-## Downloading from the download page
-
-It's also possible to download the source code from the [http://code.google.com/p/rift-authenticator-for-windows/downloads/list project download page].
-
 # Compiling the project
 
 * Open the !RiftAuthenticator.sln from the downloaded source code. It should automatically start Visual Studio 2010.
